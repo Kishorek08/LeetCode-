@@ -9,9 +9,9 @@ class Solution {
             }
         }
         int cnt = 0;
-        for(char c : mpp){
-            for(int i = 0;i<m;i++){
-                if(stones.charAt(i) == c) cnt++;
+        for (int i = 0; i < m; i++) {
+            if (mpp.contains(stones.charAt(i))) {
+                cnt++;
             }
         }
         return cnt;
